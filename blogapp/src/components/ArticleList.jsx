@@ -15,5 +15,5 @@ function ArticleList({ posts }) {
     </main>
   );
 }
-
+//this is updated code
 export default ArticleList;
